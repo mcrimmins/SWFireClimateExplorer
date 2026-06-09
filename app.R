@@ -3,7 +3,7 @@
 # PURPOSE: An interactive Shiny dashboard for visualizing the relationship 
 #          between historical fire perimeters (MTBS) and antecedent seasonal 
 #          climate anomalies (Z-scores) in Arizona and New Mexico.
-# AUTHOR:  Mike Crimmins, University of Arizona, crimmins@arizona.edu
+# AUTHOR:  Mike Crimmins, University of Arizona, crimmins@arizona.edu, Gemini
 # DATE:    January 2026
 # DATA:    MTBS Fire Perimeters (1984-2021), PRISM Climate Data
 # 
